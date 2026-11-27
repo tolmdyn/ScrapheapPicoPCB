@@ -1752,7 +1752,7 @@
 	)
 	(global_label "NFC_TX_1"
 		(shape input)
-		(at 176.53 45.72 180)
+		(at 176.53 50.8 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1762,7 +1762,7 @@
 		)
 		(uuid "00e65ff8-5d9b-4769-9264-221fa1a9512d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 165.1881 45.72 0)
+			(at 165.1881 50.8 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1796,7 +1796,7 @@
 	)
 	(global_label "NFC_TX_5"
 		(shape input)
-		(at 68.58 97.79 0)
+		(at 68.58 95.25 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1806,7 +1806,7 @@
 		)
 		(uuid "0b62e628-ad86-47e2-b141-e8b29ad83497")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 79.9219 97.79 0)
+			(at 79.9219 95.25 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1840,7 +1840,7 @@
 	)
 	(global_label "NFC_TX_2"
 		(shape input)
-		(at 176.53 57.15 180)
+		(at 176.53 62.23 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1850,7 +1850,7 @@
 		)
 		(uuid "1901c4b9-6766-4839-acec-2df64e743fe0")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 165.1881 57.15 0)
+			(at 165.1881 62.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1928,7 +1928,7 @@
 	)
 	(global_label "NFC_RX_2"
 		(shape input)
-		(at 123.19 85.09 0)
+		(at 123.19 87.63 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1938,7 +1938,7 @@
 		)
 		(uuid "2a0c09d4-af2d-43b5-bd85-f21c1824269c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 134.8343 85.09 0)
+			(at 134.8343 87.63 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1994,7 +1994,7 @@
 	)
 	(global_label "NFC_TX_2"
 		(shape input)
-		(at 68.58 85.09 0)
+		(at 68.58 87.63 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2004,7 +2004,7 @@
 		)
 		(uuid "39a49c33-ceac-4b5e-a98c-3a984765f69b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 79.9219 85.09 0)
+			(at 79.9219 87.63 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2016,7 +2016,7 @@
 	)
 	(global_label "NFC_RX_1"
 		(shape input)
-		(at 123.19 82.55 0)
+		(at 123.19 85.09 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2026,7 +2026,7 @@
 		)
 		(uuid "4b89fbd7-c7e8-4300-bcfe-f1c573d2a11d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 134.8343 82.55 0)
+			(at 134.8343 85.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2038,7 +2038,7 @@
 	)
 	(global_label "NFC_RX_5"
 		(shape input)
-		(at 123.19 97.79 0)
+		(at 123.19 95.25 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2048,7 +2048,7 @@
 		)
 		(uuid "50812f56-52aa-4675-8344-159dccbfbfd5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 134.8343 97.79 0)
+			(at 134.8343 95.25 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2060,7 +2060,7 @@
 	)
 	(global_label "NFC_RX_0"
 		(shape input)
-		(at 123.19 90.17 0)
+		(at 123.19 82.55 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2070,7 +2070,7 @@
 		)
 		(uuid "573f5b7b-80b6-4184-97c5-915d17c985ea")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 134.8343 90.17 0)
+			(at 134.8343 82.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2192,7 +2192,7 @@
 	)
 	(global_label "NFC_TX_0"
 		(shape input)
-		(at 68.58 90.17 0)
+		(at 68.58 82.55 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2202,7 +2202,7 @@
 		)
 		(uuid "838f25f1-8c36-4b57-b375-683e180fb425")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 79.9219 90.17 0)
+			(at 79.9219 82.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2212,7 +2212,7 @@
 			)
 		)
 	)
-	(global_label "GPIO12"
+	(global_label "GPIO9"
 		(shape input)
 		(at 97.79 82.55 180)
 		(fields_autoplaced yes)
@@ -2224,7 +2224,7 @@
 		)
 		(uuid "8cf8c374-bdcf-4754-af11-084dbf790977")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 88.5647 82.55 0)
+			(at 89.7742 82.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2236,7 +2236,7 @@
 	)
 	(global_label "NFC_TX_0"
 		(shape input)
-		(at 176.53 34.29 180)
+		(at 176.53 39.37 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2246,7 +2246,7 @@
 		)
 		(uuid "8d85e80c-f6b7-4150-9b15-b8619fe50ff1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 165.1881 34.29 0)
+			(at 165.1881 39.37 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2258,7 +2258,7 @@
 	)
 	(global_label "NFC_RX_3"
 		(shape input)
-		(at 123.19 87.63 0)
+		(at 123.19 90.17 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2268,7 +2268,7 @@
 		)
 		(uuid "9ce8cbb1-dcd3-4565-b575-1d9149ee8f79")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 134.8343 87.63 0)
+			(at 134.8343 90.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2280,7 +2280,7 @@
 	)
 	(global_label "NFC_TX_5"
 		(shape input)
-		(at 176.53 91.44 180)
+		(at 176.53 96.52 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2290,7 +2290,7 @@
 		)
 		(uuid "9fb9931f-c475-47bc-bc77-43cdceaf25ad")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 165.1881 91.44 0)
+			(at 165.1881 96.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2346,7 +2346,7 @@
 	)
 	(global_label "NFC_TX_3"
 		(shape input)
-		(at 68.58 87.63 0)
+		(at 68.58 90.17 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2356,7 +2356,7 @@
 		)
 		(uuid "acadb42a-fcc6-49a8-b26a-476498d91b9a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 79.9219 87.63 0)
+			(at 79.9219 90.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2390,7 +2390,7 @@
 	)
 	(global_label "NFC_TX_3"
 		(shape input)
-		(at 176.53 68.58 180)
+		(at 176.53 73.66 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2400,7 +2400,7 @@
 		)
 		(uuid "b15e554f-3f83-4ef3-99ad-134e4192cdf2")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 165.1881 68.58 0)
+			(at 165.1881 73.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2500,7 +2500,7 @@
 	)
 	(global_label "NFC_TX_4"
 		(shape input)
-		(at 176.53 80.01 180)
+		(at 176.53 85.09 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2510,7 +2510,7 @@
 		)
 		(uuid "cc7ba333-1a86-46f8-8aea-541ece652e4f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 165.1881 80.01 0)
+			(at 165.1881 85.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2544,7 +2544,7 @@
 	)
 	(global_label "NFC_TX_1"
 		(shape input)
-		(at 68.58 82.55 0)
+		(at 68.58 85.09 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2554,7 +2554,7 @@
 		)
 		(uuid "d3056291-ef6f-4cc6-832e-9395bb427aa8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 79.9219 82.55 0)
+			(at 79.9219 85.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2564,7 +2564,7 @@
 			)
 		)
 	)
-	(global_label "GPIO11"
+	(global_label "GPIO8"
 		(shape input)
 		(at 41.91 82.55 180)
 		(fields_autoplaced yes)
@@ -2576,7 +2576,7 @@
 		)
 		(uuid "d7ba516a-582e-4763-ad6e-600c5867cad8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 32.6847 82.55 0)
+			(at 33.8942 82.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2995,7 +2995,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 68.58 95.25 90)
+		(at 68.58 97.79 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3004,7 +3004,7 @@
 		(fields_autoplaced yes)
 		(uuid "26401064-b53b-4ed5-a012-b93a2710563c")
 		(property "Reference" "#PWR034"
-			(at 74.93 95.25 0)
+			(at 74.93 97.79 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3013,7 +3013,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 72.39 95.2499 90)
+			(at 72.39 97.7899 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3022,7 +3022,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 68.58 95.25 0)
+			(at 68.58 97.79 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3031,7 +3031,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 68.58 95.25 0)
+			(at 68.58 97.79 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3040,7 +3040,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 68.58 95.25 0)
+			(at 68.58 97.79 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3409,17 +3409,16 @@
 	)
 	(symbol
 		(lib_id "SparkFun-PowerSymbol:3.3V")
-		(at 176.53 39.37 90)
+		(at 176.53 34.29 90)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "44065cb5-0487-4b1a-9654-8b2cc672204d")
 		(property "Reference" "#PWR047"
-			(at 180.34 39.37 0)
+			(at 180.34 34.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3428,7 +3427,7 @@
 			)
 		)
 		(property "Value" "3.3V"
-			(at 172.72 39.37 0)
+			(at 170.688 34.036 90)
 			(do_not_autoplace yes)
 			(effects
 				(font
@@ -3437,7 +3436,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 176.53 39.37 0)
+			(at 176.53 34.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3446,7 +3445,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 176.53 39.37 0)
+			(at 176.53 34.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3455,7 +3454,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"3.3V\""
-			(at 182.88 39.37 0)
+			(at 182.88 34.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4131,7 +4130,7 @@
 	)
 	(symbol
 		(lib_id "SparkFun-PowerSymbol:3.3V")
-		(at 176.53 73.66 90)
+		(at 176.53 68.58 90)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -4141,7 +4140,7 @@
 		(fields_autoplaced yes)
 		(uuid "5984e086-3fd2-4d8e-b090-c935cddfcadb")
 		(property "Reference" "#PWR053"
-			(at 180.34 73.66 0)
+			(at 180.34 68.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4150,7 +4149,7 @@
 			)
 		)
 		(property "Value" "3.3V"
-			(at 172.72 73.66 0)
+			(at 172.72 68.58 0)
 			(do_not_autoplace yes)
 			(effects
 				(font
@@ -4159,7 +4158,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 176.53 73.66 0)
+			(at 176.53 68.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4168,7 +4167,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 176.53 73.66 0)
+			(at 176.53 68.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4177,7 +4176,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"3.3V\""
-			(at 182.88 73.66 0)
+			(at 182.88 68.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4720,17 +4719,16 @@
 	)
 	(symbol
 		(lib_id "SparkFun-PowerSymbol:3.3V")
-		(at 176.53 96.52 90)
+		(at 176.53 91.44 90)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "80f50ad1-873e-4837-9151-24416e4b9fdc")
 		(property "Reference" "#PWR057"
-			(at 180.34 96.52 0)
+			(at 180.34 91.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4739,7 +4737,7 @@
 			)
 		)
 		(property "Value" "3.3V"
-			(at 172.72 96.52 0)
+			(at 170.942 91.44 90)
 			(do_not_autoplace yes)
 			(effects
 				(font
@@ -4748,7 +4746,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 176.53 96.52 0)
+			(at 176.53 91.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4757,7 +4755,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 176.53 96.52 0)
+			(at 176.53 91.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4766,7 +4764,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"3.3V\""
-			(at 182.88 96.52 0)
+			(at 182.88 91.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4855,7 +4853,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 123.19 95.25 90)
+		(at 123.19 97.79 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4864,7 +4862,7 @@
 		(fields_autoplaced yes)
 		(uuid "8945e065-7839-4c58-8b86-f2ee005361b3")
 		(property "Reference" "#PWR044"
-			(at 129.54 95.25 0)
+			(at 129.54 97.79 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4873,7 +4871,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 127 95.2499 90)
+			(at 127 97.7899 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4882,7 +4880,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 123.19 95.25 0)
+			(at 123.19 97.79 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4891,7 +4889,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 123.19 95.25 0)
+			(at 123.19 97.79 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4900,7 +4898,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 123.19 95.25 0)
+			(at 123.19 97.79 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5473,7 +5471,7 @@
 	)
 	(symbol
 		(lib_id "SparkFun-PowerSymbol:3.3V")
-		(at 176.53 62.23 90)
+		(at 176.53 57.15 90)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -5483,7 +5481,7 @@
 		(fields_autoplaced yes)
 		(uuid "a7c455e0-baaf-4674-9d78-cd0e076a4b20")
 		(property "Reference" "#PWR051"
-			(at 180.34 62.23 0)
+			(at 180.34 57.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5492,7 +5490,7 @@
 			)
 		)
 		(property "Value" "3.3V"
-			(at 172.72 62.23 0)
+			(at 172.72 57.15 0)
 			(do_not_autoplace yes)
 			(effects
 				(font
@@ -5501,7 +5499,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 176.53 62.23 0)
+			(at 176.53 57.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5510,7 +5508,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 176.53 62.23 0)
+			(at 176.53 57.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5519,7 +5517,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"3.3V\""
-			(at 182.88 62.23 0)
+			(at 182.88 57.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6705,17 +6703,16 @@
 	)
 	(symbol
 		(lib_id "SparkFun-PowerSymbol:3.3V")
-		(at 176.53 85.09 90)
+		(at 176.53 80.01 90)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "d0dd9543-4c57-4a09-b723-a6bee8384e26")
 		(property "Reference" "#PWR055"
-			(at 180.34 85.09 0)
+			(at 180.34 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6724,7 +6721,7 @@
 			)
 		)
 		(property "Value" "3.3V"
-			(at 172.72 85.09 0)
+			(at 170.942 80.01 90)
 			(do_not_autoplace yes)
 			(effects
 				(font
@@ -6733,7 +6730,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 176.53 85.09 0)
+			(at 176.53 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6742,7 +6739,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 176.53 85.09 0)
+			(at 176.53 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6751,7 +6748,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"3.3V\""
-			(at 182.88 85.09 0)
+			(at 182.88 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7117,17 +7114,16 @@
 	)
 	(symbol
 		(lib_id "SparkFun-PowerSymbol:3.3V")
-		(at 176.53 50.8 90)
+		(at 176.53 45.72 90)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "dd292ded-a584-4217-8e28-3fc9a30e2318")
 		(property "Reference" "#PWR049"
-			(at 180.34 50.8 0)
+			(at 180.34 45.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7136,7 +7132,7 @@
 			)
 		)
 		(property "Value" "3.3V"
-			(at 172.72 50.8 0)
+			(at 170.942 45.72 90)
 			(do_not_autoplace yes)
 			(effects
 				(font
@@ -7145,7 +7141,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 176.53 50.8 0)
+			(at 176.53 45.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7154,7 +7150,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 176.53 50.8 0)
+			(at 176.53 45.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7163,7 +7159,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"3.3V\""
-			(at 182.88 50.8 0)
+			(at 182.88 45.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)

@@ -517,6 +517,389 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "SparkFun-Jumper:SolderJumper_2_Bridged_No_Silk"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "JP"
+				(at 0 2.032 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "~"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "SparkFun-Jumper:Jumper_2_NC_Trace_NoSilk"
+				(at -0.254 -4.572 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 -6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Solder Jumper, 2-pole, closed/bridged"
+				(at 0 -8.89 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "SparkFun solder jumper SPST"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "SolderJumper*Bridged*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "SolderJumper_2_Bridged_No_Silk_0_1"
+				(rectangle
+					(start -0.508 0.508)
+					(end 0.508 -0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.254 1.016) (xy -0.254 -1.016)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -0.254 -1.016)
+					(mid -1.2656 0)
+					(end -0.254 1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -0.254 -1.016)
+					(mid -1.2656 0)
+					(end -0.254 1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(arc
+					(start 0.254 1.016)
+					(mid 1.2656 0)
+					(end 0.254 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0.254 1.016)
+					(mid 1.2656 0)
+					(end 0.254 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 1.016) (xy 0.254 -1.016)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SolderJumper_2_Bridged_No_Silk_1_1"
+				(pin passive line
+					(at -2.54 0 0)
+					(length 1.27)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 0 180)
+					(length 1.27)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "SparkFun-Jumper:SolderJumper_2_Open_No_Silk"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "JP"
+				(at 0 2.032 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "~"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "SparkFun-Jumper:Jumper_2_NO_NoSilk"
+				(at 0 -3.302 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 -6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Solder Jumper, 2-pole, open"
+				(at 0 -8.89 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "SparkFun solder jumper SPST"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "SolderJumper*Open*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "SolderJumper_2_Open_No_Silk_0_1"
+				(polyline
+					(pts
+						(xy -0.254 1.016) (xy -0.254 -1.016)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -0.254 -1.016)
+					(mid -1.2656 0)
+					(end -0.254 1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -0.254 -1.016)
+					(mid -1.2656 0)
+					(end -0.254 1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(arc
+					(start 0.254 1.016)
+					(mid 1.2656 0)
+					(end 0.254 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0.254 1.016)
+					(mid 1.2656 0)
+					(end 0.254 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 1.016) (xy 0.254 -1.016)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SolderJumper_2_Open_No_Silk_1_1"
+				(pin passive line
+					(at -2.54 0 0)
+					(length 1.27)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 0 180)
+					(length 1.27)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "SparkFun-PowerSymbol:3.3V"
 			(power)
 			(pin_names
@@ -939,6 +1322,18 @@
 		(uuid "12dc2dc9-e184-464b-bc09-562617176f92")
 	)
 	(junction
+		(at 60.96 110.49)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2cc4ff34-9d9d-4a8b-b39c-fbda64248b05")
+	)
+	(junction
+		(at 60.96 105.41)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "89addd41-56b9-42b8-b285-f29846411a50")
+	)
+	(junction
 		(at 151.13 34.29)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -978,7 +1373,17 @@
 	)
 	(wire
 		(pts
-			(xy 100.33 48.26) (xy 110.49 48.26)
+			(xy 60.96 110.49) (xy 58.42 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "09d051a3-4d12-4289-a2c0-707d7806e522")
+	)
+	(wire
+		(pts
+			(xy 90.17 104.14) (xy 100.33 104.14)
 		)
 		(stroke
 			(width 0)
@@ -998,6 +1403,16 @@
 	)
 	(wire
 		(pts
+			(xy 60.96 110.49) (xy 60.96 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "16aef862-2507-4d02-bb55-c8e56c8348ea")
+	)
+	(wire
+		(pts
 			(xy 154.94 69.85) (xy 148.59 69.85)
 		)
 		(stroke
@@ -1005,6 +1420,16 @@
 			(type default)
 		)
 		(uuid "1ab41081-3620-4ca8-a1dd-aaaa93d6f43b")
+	)
+	(wire
+		(pts
+			(xy 60.96 99.06) (xy 58.42 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d677cf6-b08c-4a67-b29b-efe6cbe500eb")
 	)
 	(wire
 		(pts
@@ -1028,7 +1453,7 @@
 	)
 	(wire
 		(pts
-			(xy 100.33 55.88) (xy 110.49 55.88)
+			(xy 90.17 111.76) (xy 100.33 111.76)
 		)
 		(stroke
 			(width 0)
@@ -1038,7 +1463,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 55.88) (xy 76.2 55.88)
+			(xy 78.74 111.76) (xy 66.04 111.76)
 		)
 		(stroke
 			(width 0)
@@ -1068,23 +1493,23 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 48.26) (xy 77.47 48.26)
+			(xy 78.74 109.22) (xy 60.96 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4069b824-9fa6-4f17-8d51-9069dd7b4b84")
+	)
+	(wire
+		(pts
+			(xy 78.74 104.14) (xy 67.31 104.14)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "41c21781-c418-4783-b0cb-e6b31c55be1e")
-	)
-	(wire
-		(pts
-			(xy 74.93 50.8) (xy 88.9 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "45083a81-debd-4e3e-ab0b-b34d35196703")
 	)
 	(wire
 		(pts
@@ -1095,6 +1520,16 @@
 			(type default)
 		)
 		(uuid "4665fc82-4944-4366-8fce-cc3a6d80eca2")
+	)
+	(wire
+		(pts
+			(xy 60.96 106.68) (xy 78.74 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4af4428f-2b2b-4e12-9171-5ba45566d0ce")
 	)
 	(wire
 		(pts
@@ -1118,16 +1553,6 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 53.34) (xy 88.9 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5c6425c8-5b9e-4b5f-affa-f3b334bd9768")
-	)
-	(wire
-		(pts
 			(xy 154.94 72.39) (xy 148.59 72.39)
 		)
 		(stroke
@@ -1148,7 +1573,7 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 55.88) (xy 76.2 58.42)
+			(xy 66.04 111.76) (xy 66.04 114.3)
 		)
 		(stroke
 			(width 0)
@@ -1208,13 +1633,23 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 48.26) (xy 77.47 43.18)
+			(xy 67.31 104.14) (xy 67.31 99.06)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "9ce296d6-c3e9-4bff-a7b8-e85f49bdcade")
+	)
+	(wire
+		(pts
+			(xy 60.96 105.41) (xy 60.96 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9dc08d6d-bb0d-481d-927b-49140a6d8301")
 	)
 	(wire
 		(pts
@@ -1248,7 +1683,7 @@
 	)
 	(wire
 		(pts
-			(xy 100.33 52.07) (xy 110.49 52.07)
+			(xy 90.17 107.95) (xy 100.33 107.95)
 		)
 		(stroke
 			(width 0)
@@ -1298,6 +1733,16 @@
 	)
 	(wire
 		(pts
+			(xy 60.96 109.22) (xy 60.96 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "da979dc7-1429-45f3-95e3-23ad42842c66")
+	)
+	(wire
+		(pts
 			(xy 195.58 69.85) (xy 199.39 69.85)
 		)
 		(stroke
@@ -1305,6 +1750,16 @@
 			(type default)
 		)
 		(uuid "dcb1010d-4fa9-4531-98d0-f9cd54099e28")
+	)
+	(wire
+		(pts
+			(xy 58.42 105.41) (xy 60.96 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e4da2372-3d4a-4459-8fbb-c4e122d038fb")
 	)
 	(wire
 		(pts
@@ -1318,6 +1773,16 @@
 	)
 	(wire
 		(pts
+			(xy 60.96 105.41) (xy 60.96 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e7bb1c19-ed73-4071-8ee8-d4a3e0b8aff9")
+	)
+	(wire
+		(pts
 			(xy 154.94 43.18) (xy 148.59 43.18)
 		)
 		(stroke
@@ -1325,6 +1790,16 @@
 			(type default)
 		)
 		(uuid "f0d320b8-402e-4d46-9cfc-08f56029fd09")
+	)
+	(wire
+		(pts
+			(xy 58.42 116.84) (xy 60.96 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f6df46d1-bc61-4da2-b058-5345057bc4dc")
 	)
 	(wire
 		(pts
@@ -1392,7 +1867,7 @@
 	)
 	(global_label "GPIO0"
 		(shape input)
-		(at 74.93 53.34 180)
+		(at 53.34 110.49 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1402,7 +1877,29 @@
 		)
 		(uuid "2c2dbad5-9d4a-4bbc-91d7-a69f381e25d8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 66.9142 53.34 0)
+			(at 45.3242 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "GPIO0"
+		(shape input)
+		(at 53.34 99.06 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "38dbf6b3-b26f-484e-a5d4-cb85fd83353b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 45.3242 99.06 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1456,9 +1953,31 @@
 			)
 		)
 	)
+	(global_label "GPIO1"
+		(shape input)
+		(at 53.34 116.84 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6373ec99-bd41-41a4-b1ea-7b5bf3305407")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 45.3242 116.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
 	(global_label "B"
 		(shape input)
-		(at 110.49 52.07 0)
+		(at 100.33 107.95 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1468,7 +1987,7 @@
 		)
 		(uuid "944e3089-cf3b-4d53-a999-a89d1c9226ca")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 114.091 52.07 0)
+			(at 103.931 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1568,7 +2087,7 @@
 	)
 	(global_label "GPIO1"
 		(shape input)
-		(at 74.93 50.8 180)
+		(at 53.34 105.41 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1578,7 +2097,7 @@
 		)
 		(uuid "d294ac0c-9143-4599-aca8-748da1b3d1cf")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 66.9142 50.8 0)
+			(at 45.3242 105.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1590,7 +2109,7 @@
 	)
 	(global_label "A"
 		(shape input)
-		(at 110.49 48.26 0)
+		(at 100.33 104.14 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1600,7 +2119,7 @@
 		)
 		(uuid "d80d5f6c-d09d-4437-8cd7-e7823d9489f1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 113.9096 48.26 0)
+			(at 103.7496 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1612,7 +2131,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 76.2 58.42 0)
+		(at 66.04 114.3 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1621,7 +2140,7 @@
 		(fields_autoplaced yes)
 		(uuid "00e25d39-88ba-4539-8dd4-445da40c858b")
 		(property "Reference" "#PWR025"
-			(at 76.2 64.77 0)
+			(at 66.04 120.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1630,7 +2149,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 76.2 63.5 0)
+			(at 66.04 119.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1638,7 +2157,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 76.2 58.42 0)
+			(at 66.04 114.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1647,7 +2166,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 76.2 58.42 0)
+			(at 66.04 114.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1656,7 +2175,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 76.2 58.42 0)
+			(at 66.04 114.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1917,7 +2436,7 @@
 	)
 	(symbol
 		(lib_id "SparkFun-PowerSymbol:3.3V")
-		(at 77.47 43.18 0)
+		(at 67.31 99.06 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1926,7 +2445,7 @@
 		(fields_autoplaced yes)
 		(uuid "61116b9d-3ac0-4d08-9798-70a8ce33ed13")
 		(property "Reference" "#PWR026"
-			(at 77.47 46.99 0)
+			(at 67.31 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1935,7 +2454,7 @@
 			)
 		)
 		(property "Value" "3.3V"
-			(at 77.47 39.37 0)
+			(at 67.31 95.25 0)
 			(do_not_autoplace yes)
 			(effects
 				(font
@@ -1944,7 +2463,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 77.47 43.18 0)
+			(at 67.31 99.06 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1953,7 +2472,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 77.47 43.18 0)
+			(at 67.31 99.06 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1962,7 +2481,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"3.3V\""
-			(at 77.47 49.53 0)
+			(at 67.31 105.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2118,7 +2637,7 @@
 	)
 	(symbol
 		(lib_id "waveshare-rs485-ttl:waveshare-rs485-ttl")
-		(at 95.25 52.07 180)
+		(at 85.09 107.95 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2126,7 +2645,7 @@
 		(dnp no)
 		(uuid "8b6ec119-a7ea-4d2b-8c05-7efa132f46b7")
 		(property "Reference" "U5"
-			(at 94.615 62.23 0)
+			(at 84.455 118.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2134,7 +2653,7 @@
 			)
 		)
 		(property "Value" "RS485-TTL"
-			(at 94.615 59.69 0)
+			(at 84.455 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2142,7 +2661,7 @@
 			)
 		)
 		(property "Footprint" "Waveshare-TTL-To-RS485-C-Kicad:Waveshare-RS485-TTL"
-			(at 93.472 59.436 0)
+			(at 83.312 115.316 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2151,7 +2670,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 95.25 52.07 0)
+			(at 85.09 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2160,7 +2679,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 95.25 52.07 0)
+			(at 85.09 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2193,6 +2712,142 @@
 			(project "ScrapheapPicoPCB"
 				(path "/0a0126d3-e10a-434c-bfa7-71e9aafa3ff9/95a9c5b6-9fe0-49f9-8813-a8150d9a6bbc"
 					(reference "U5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SparkFun-Jumper:SolderJumper_2_Open_No_Silk")
+		(at 55.88 116.84 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a9cfe00e-2ef3-4395-a108-1e74dd580c5b")
+		(property "Reference" "JP4"
+			(at 55.88 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "~"
+			(at 55.88 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "SparkFun-Jumper:Jumper_2_NO_NoSilk"
+			(at 55.88 120.142 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 55.88 123.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 55.88 125.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "2cec12e3-1053-428a-8beb-bc4973434618")
+		)
+		(pin "1"
+			(uuid "03c9d6c8-1db3-457e-bf72-1f18436c16b1")
+		)
+		(instances
+			(project "ScrapheapPicoPCB"
+				(path "/0a0126d3-e10a-434c-bfa7-71e9aafa3ff9/95a9c5b6-9fe0-49f9-8813-a8150d9a6bbc"
+					(reference "JP4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SparkFun-Jumper:SolderJumper_2_Bridged_No_Silk")
+		(at 55.88 105.41 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b306918f-bdbf-478d-b568-55cda61ff570")
+		(property "Reference" "JP6"
+			(at 55.88 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "~"
+			(at 55.88 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "SparkFun-Jumper:Jumper_2_NC_Trace_NoSilk"
+			(at 55.626 109.982 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 55.88 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, closed/bridged"
+			(at 55.88 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "42048b50-6901-42d6-ac3a-bb74e05fbb2d")
+		)
+		(pin "1"
+			(uuid "b9c0f583-a57c-495e-9699-b334084650a0")
+		)
+		(instances
+			(project "ScrapheapPicoPCB"
+				(path "/0a0126d3-e10a-434c-bfa7-71e9aafa3ff9/95a9c5b6-9fe0-49f9-8813-a8150d9a6bbc"
+					(reference "JP6")
 					(unit 1)
 				)
 			)
@@ -2271,6 +2926,74 @@
 		)
 	)
 	(symbol
+		(lib_id "SparkFun-Jumper:SolderJumper_2_Open_No_Silk")
+		(at 55.88 99.06 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bf3ebb1a-34e4-499d-9e5e-76e9c67b0995")
+		(property "Reference" "JP5"
+			(at 55.88 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "~"
+			(at 55.88 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "SparkFun-Jumper:Jumper_2_NO_NoSilk"
+			(at 55.88 102.362 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 55.88 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 55.88 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "f9be23b8-3658-41a7-bb3a-1d564b9d0852")
+		)
+		(pin "1"
+			(uuid "2cc89b56-a698-4a9a-864d-6e8d8f8bbb99")
+		)
+		(instances
+			(project "ScrapheapPicoPCB"
+				(path "/0a0126d3-e10a-434c-bfa7-71e9aafa3ff9/95a9c5b6-9fe0-49f9-8813-a8150d9a6bbc"
+					(reference "JP5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 199.39 69.85 90)
 		(unit 1)
@@ -2332,6 +3055,74 @@
 			(project "ScrapheapPicoPCB"
 				(path "/0a0126d3-e10a-434c-bfa7-71e9aafa3ff9/95a9c5b6-9fe0-49f9-8813-a8150d9a6bbc"
 					(reference "#PWR031")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SparkFun-Jumper:SolderJumper_2_Bridged_No_Silk")
+		(at 55.88 110.49 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e9ea86de-5896-4590-891c-21e4a29f7357")
+		(property "Reference" "JP7"
+			(at 55.88 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "~"
+			(at 55.88 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "SparkFun-Jumper:Jumper_2_NC_Trace_NoSilk"
+			(at 55.626 115.062 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 55.88 116.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, closed/bridged"
+			(at 55.88 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "6961f874-34e1-4426-b03d-1a3e70e86805")
+		)
+		(pin "1"
+			(uuid "90fde64f-f29f-4a64-a170-f081a66b40d2")
+		)
+		(instances
+			(project "ScrapheapPicoPCB"
+				(path "/0a0126d3-e10a-434c-bfa7-71e9aafa3ff9/95a9c5b6-9fe0-49f9-8813-a8150d9a6bbc"
+					(reference "JP7")
 					(unit 1)
 				)
 			)
@@ -2411,7 +3202,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 110.49 55.88 90)
+		(at 100.33 111.76 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2420,7 +3211,7 @@
 		(fields_autoplaced yes)
 		(uuid "f3557f10-65bb-4aab-9221-914c452c802f")
 		(property "Reference" "#PWR027"
-			(at 116.84 55.88 0)
+			(at 106.68 111.76 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2429,7 +3220,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 114.3 55.8799 90)
+			(at 104.14 111.7599 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2438,7 +3229,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 110.49 55.88 0)
+			(at 100.33 111.76 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2447,7 +3238,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 110.49 55.88 0)
+			(at 100.33 111.76 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2456,7 +3247,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 110.49 55.88 0)
+			(at 100.33 111.76 0)
 			(effects
 				(font
 					(size 1.27 1.27)
